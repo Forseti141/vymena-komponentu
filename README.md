@@ -37,7 +37,9 @@ Novou kartu drž vždy za okraje nebo chladič a nesahej na zlaté kontakty.
 • Zapoj napájení. Připoj potřebné napájecí kabely ze zdroje do konektorů na kartě. Dbej na to, aby konektory seděly úplně nadoraz a pojistka zacvakla (zvláště u moderních 16pinových konektorů).
 
 4. Dokončení a instalace ovladačů
+
 ()![Uploading IMG_20261208_150801151.jpg…]()
+
 Před zakrytováním skříně je dobré ověřit, že vše správně naběhne.
 • Zapoj monitor do grafické karty. Kabel (HDMI nebo DisplayPort) zapoj přímo do výstupu na nové grafické kartě, nikoliv do konektorů na základní desce.
 • Spusť počítač. Zapoj napájecí kabel, přepni vypínač zdroje do polohy I a zapni PC. Obraz zpočátku naběhne v nízkém rozlišení, což je normální.

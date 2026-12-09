@@ -38,7 +38,8 @@ Novou kartu drž vždy za okraje nebo chladič a nesahej na zlaté kontakty.
 
 4. Dokončení a instalace ovladačů
 
-()![Uploading IMG_20261208_150801151.jpg…]()
+<img width="500" alt="IMG_20261208_151430660" src="IMG_20261208_151430660.jpg" />
+
 
 Před zakrytováním skříně je dobré ověřit, že vše správně naběhne.
 • Zapoj monitor do grafické karty. Kabel (HDMI nebo DisplayPort) zapoj přímo do výstupu na nové grafické kartě, nikoliv do konektorů na základní desce.

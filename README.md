@@ -1,4 +1,4 @@
-# vymena-komponentu
+<img width="4080" height="3072" alt="IMG_20261208_150715091" src="https://github.com/user-attachments/assets/80c65468-5953-4e5d-8472-21893efc0aee" /># vymena-komponentu
 pololetni project
 
 Výměna grafické karty (GPU) ve stolním počítači zabere zhruba 15 až 30 minut a vystačíš si s obyčejným křížovým šroubovákem. Níže najdeš kompletní postup od softwarové přípravy až po první spuštění.
@@ -10,11 +10,12 @@ Než začneš počítač rozebírat, připrav si systém i pracovní místo.
 • Odinstaluj staré ovladače. Pokud přecházíš mezi různými výrobci (například z NVIDIA na AMD nebo Intel), stáhni si nástroj Display Driver Uninstaller (DDU). Spusť Windows v nouzovém režimu, v DDU zvol možnost odinstalace ovladačů s vypnutím PC a nech program práci dokončit.
 • Vypni a odpoj počítač. Počítač kompletně vypni, přepni kolébkový vypínač na zadní straně zdroje do polohy 0 a vytáhni napájecí kabel ze zásuvky.
 • Odpoj kabely a vybij elektřinu. Odpoj kabel od monitoru i další periferie. Poté stiskni na pár sekund zapínací tlačítko na skříni, aby se vybily zbytkové kondenzátory, a dotkni se nenatřené kovové části skříně kvůli vybití statické elektřiny.
+()![Uploading IMG_20261208_150801151.jpg…]()
 
-<img width="500" alt="IMG_20261208_150712549" src="https://github.com/user-attachments/assets/98e7cd8a-1c67-40ee-9756-da70eb9aa7e9" />
 
 
 2. Vyjmutí staré grafické karty
+/>![Uploading IMG_20261208_150715091.jpg…]
 
 Polož počítač na bok (základní deskou dolů), aby se ti s komponentami lépe manipulovalo.
 • Otevři skříň. Odšroubuj a sundej levou bočnici počítačové skříně.
@@ -22,6 +23,7 @@ Polož počítač na bok (základní deskou dolů), aby se ti s komponentami lé
 • Odšroubuj záslepku. Na zadní straně skříně povol šroubky (případně odklop krytku), které drží kovový štítek grafické karty k šasi.
 • Uvolni pojistku na desce. Na pravém konci PCIe slotu na základní desce najdeš plastovou páčku. Zatlač ji směrem k základní desce (u některých desek se posouvá do strany nebo se odjišťuje tlačítkem), dokud karta nepovolí.
 • Vytáhni kartu. Uchop kartu oběma rukama za její okraje a rovnoměrným tahem kolmo vzhůru ji vytáhni ze slotu.
+<img width="500" alt="IMG_20261208_150712549" src="https://github.com/user-attachments/assets/98e7cd8a-1c67-40ee-9756-da70eb9aa7e9" 
 
 3. Instalace nové grafické karty
 

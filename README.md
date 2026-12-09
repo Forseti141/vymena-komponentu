@@ -14,12 +14,7 @@ Než začneš počítač rozebírat, připrav si systém i pracovní místo.
 • Odinstaluj staré ovladače. Pokud přecházíš mezi různými výrobci (například z NVIDIA na AMD nebo Intel), stáhni si nástroj Display Driver Uninstaller (DDU). Spusť Windows v nouzovém režimu, v DDU zvol možnost odinstalace ovladačů s vypnutím PC a nech program práci dokončit.
 • Vypni a odpoj počítač. Počítač kompletně vypni, přepni kolébkový vypínač na zadní straně zdroje do polohy 0 a vytáhni napájecí kabel ze zásuvky.
 • Odpoj kabely a vybij elektřinu. Odpoj kabel od monitoru i další periferie. Poté stiskni na pár sekund zapínací tlačítko na skříni, aby se vybily zbytkové kondenzátory, a dotkni se nenatřené kovové části skříně kvůli vybití statické elektřiny.
-
-![Uploading IMG_20261208_150801151.jpg…]
-
-
-
-
+![Uploading IMG_20261208_150801151.jpg…]()
 
 2. Vyjmutí staré grafické karty
    

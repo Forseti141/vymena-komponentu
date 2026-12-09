@@ -20,6 +20,7 @@ Než začneš počítač rozebírat, připrav si systém i pracovní místo.
 
 
 
+
 2. Vyjmutí staré grafické karty
    
 />![Uploading IMG_20261208_150715091.jpg…]

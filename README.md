@@ -11,7 +11,7 @@ Než začneš počítač rozebírat, připrav si systém i pracovní místo.
 • Vypni a odpoj počítač. Počítač kompletně vypni, přepni kolébkový vypínač na zadní straně zdroje do polohy 0 a vytáhni napájecí kabel ze zásuvky.
 • Odpoj kabely a vybij elektřinu. Odpoj kabel od monitoru i další periferie. Poté stiskni na pár sekund zapínací tlačítko na skříni, aby se vybily zbytkové kondenzátory, a dotkni se nenatřené kovové části skříně kvůli vybití statické elektřiny.
 
-<img width="4080" height="3072" alt="IMG_20261208_150712549" src="https://github.com/user-attachments/assets/98e7cd8a-1c67-40ee-9756-da70eb9aa7e9" />
+<img width="500" alt="IMG_20261208_150712549" src="https://github.com/user-attachments/assets/98e7cd8a-1c67-40ee-9756-da70eb9aa7e9" />
 
 
 2. Vyjmutí staré grafické karty

@@ -1,0 +1,2 @@
+# vymena-komponentu
+pololetni project

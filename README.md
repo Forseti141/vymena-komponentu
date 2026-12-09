@@ -30,6 +30,9 @@ Polož počítač na bok (základní deskou dolů), aby se ti s komponentami lé
 
 3. Instalace nové grafické karty
 
+
+<img width="500" alt="IMG_20261208_150801151" src="IMG_20261208_150801151.jpg" />
+
 Novou kartu drž vždy za okraje nebo chladič a nesahej na zlaté kontakty.
 • Uprav záslepky ve skříni. Novější karty bývají širší a zabírají dva až tři sloty. Podle potřeby odstraň ze zadní stěny skříně další kovové záslepky.
 • Zasuň kartu do slotu. Zarovnej konektor karty s dlouhým PCIe x16 slotem (nejblíže procesoru) a zkontroluj, že je pojistka slotu otevřená. Zatlač kartu rovnoměrně dolů, dokud pojistka slyšitelně nezacvakne.

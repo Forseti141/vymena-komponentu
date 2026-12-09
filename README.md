@@ -1,12 +1,11 @@
- /># vymena-komponentu
+vymena-komponentu
 pololetni project
 
 Výměna grafické karty (GPU) ve stolním počítači zabere zhruba 15 až 30 minut a vystačíš si s obyčejným křížovým šroubovákem. Níže najdeš kompletní postup od softwarové přípravy až po první spuštění.
+
 1. Příprava před samotnou výměnou
 
-<p align="center">
-  <img width="500" alt="IMG_20261208_150715091" src="https://github.com/user-attachments/assets/80c65468-5953-4e5d-8472-21893efc0aee" />
-</p>
+ <img width="500" alt="IMG_20261208_150715091" src="https://github.com/user-attachments/assets/80c65468-5953-4e5d-8472-21893efc0aee" />
 
 
 Než začneš počítač rozebírat, připrav si systém i pracovní místo.

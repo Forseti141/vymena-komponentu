@@ -19,7 +19,7 @@ Polož počítač na bok (základní deskou dolů), aby se ti s komponentami lé
 • Odšroubuj záslepku. Na zadní straně skříně povol šroubky (případně odklop krytku), které drží kovový štítek grafické karty k šasi.
 • Uvolni pojistku na desce. Na pravém konci PCIe slotu na základní desce najdeš plastovou páčku. Zatlač ji směrem k základní desce (u některých desek se posouvá do strany nebo se odjišťuje tlačítkem), dokud karta nepovolí.
 • Vytáhni kartu. Uchop kartu oběma rukama za její okraje a rovnoměrným tahem kolmo vzhůru ji vytáhni ze slotu.
-![Uploading IMG_20261208_150712549.jpg…]()
+Uploading IMG_20261208_150712549.jpg…
 
 3. Instalace nové grafické karty
 

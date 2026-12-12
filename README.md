@@ -48,3 +48,7 @@ Před zakrytováním skříně je dobré ověřit, že vše správně naběhne.
 • Spusť počítač. Zapoj napájecí kabel, přepni vypínač zdroje do polohy I a zapni PC. Obraz zpočátku naběhne v nízkém rozlišení, což je normální.
 • Nainstaluj ovladače. Stáhni si nejnovější ovladače přímo z webu výrobce čipu — NVIDIA, AMD nebo Intel. Po instalaci počítač restartuj.
 • Zavři skříň a otestuj. Nasaď zpět bočnici skříně. V zátěži (například ve hře nebo v programu GPU-Z) pak zkontroluj teploty a otáčky ventilátorů
+
+Děkování
+tímto bych chtěl poděkovat Ondrovy pumrovy a Kubovy Maisnerovy za pomoc vymeny grafické karty
+a používal jsem ai jako navod pro vymenu GPU 

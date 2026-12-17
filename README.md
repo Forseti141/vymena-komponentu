@@ -6,8 +6,11 @@ Výměna grafické karty (GPU) ve stolním počítači zabere zhruba 15 až 30 m
 citace zdroju:
 
 https://www.guru3d.com/download/display-driver-uninstaller-download/
+
 https://www.youtube.com/watch?v=QrvvZozdVNo
+
 https://www.bestcomp.cz/blog/jak-vymenit-grafickou-kartu-navod-krok-za-krokem/
+
 https://www.nvidia.com/cs-cz/software/nvidia-app/
 
 1. Příprava před samotnou výměnou

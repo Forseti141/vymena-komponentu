@@ -1,6 +1,7 @@
 vymena-komponentu
 
 autor: Vojtěch Horáček
+
 cil:
 
 Cílem tohoto návodu je ukázat, jak správně a bezpečně vyměnit grafickou kartu (GPU) ve stolním počítači bez nutnosti navštěvovat servis. Návod provede čtenáře celým procesem od přípravy počítače a odinstalování starých ovladačů až po instalaci nové grafické karty a potřebného softwaru. Díky výměně lze zvýšit grafický výkon počítače, zlepšit plynulost her a celkově zlepšit jeho využití

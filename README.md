@@ -5,13 +5,15 @@ autor: Vojtěch Horáček
 Výměna grafické karty (GPU) ve stolním počítači zabere zhruba 15 až 30 minut a vystačíš si s obyčejným křížovým šroubovákem. Níže najdeš kompletní postup od softwarové přípravy až po první spuštění.
 citace zdroju:
 
-https://www.guru3d.com/download/display-driver-uninstaller-download/
+BESTCOMP. Jak vyměnit grafickou kartu – návod krok za krokem [online]. 27. 7. 2025 [cit. 2026-12-17]. Dostupné z: https://www.bestcomp.cz/blog/jak-vymenit-grafickou-kartu-navod-krok-za-krokem/
 
-https://www.youtube.com/watch?v=QrvvZozdVNo
+GURU3D. Display Driver Uninstaller (DDU) download [online]. [cit. 2026-12-17]. Dostupné z: https://www.guru3d.com/download/display-driver-uninstaller-download/
 
-https://www.bestcomp.cz/blog/jak-vymenit-grafickou-kartu-navod-krok-za-krokem/
+NVIDIA. NVIDIA App [online]. [cit. 2026-12-17]. Dostupné z: https://www.nvidia.com/cs-cz/software/nvidia-app/
 
-https://www.nvidia.com/cs-cz/software/nvidia-app/
+YOUTUBE. Video návod na výměnu grafické karty [online]. YouTube [cit. 2026-12-17]. Dostupné z: https://www.youtube.com/watch?v=QrvvZozdVNo
+
+
 
 1. Příprava před samotnou výměnou
 

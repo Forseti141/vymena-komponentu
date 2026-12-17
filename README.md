@@ -1,8 +1,12 @@
 vymena-komponentu
 
 autor: Vojtěch Horáček
+cil:
+
+Cílem tohoto návodu je ukázat, jak správně a bezpečně vyměnit grafickou kartu (GPU) ve stolním počítači bez nutnosti navštěvovat servis. Návod provede čtenáře celým procesem od přípravy počítače a odinstalování starých ovladačů až po instalaci nové grafické karty a potřebného softwaru. Díky výměně lze zvýšit grafický výkon počítače, zlepšit plynulost her a celkově zlepšit jeho využití
 
 Výměna grafické karty (GPU) ve stolním počítači zabere zhruba 15 až 30 minut a vystačíš si s obyčejným křížovým šroubovákem. Níže najdeš kompletní postup od softwarové přípravy až po první spuštění.
+
 citace zdroju:
 
 BESTCOMP. Jak vyměnit grafickou kartu – návod krok za krokem [online]. 27. 7. 2025 [cit. 2026-12-17]. Dostupné z: https://www.bestcomp.cz/blog/jak-vymenit-grafickou-kartu-navod-krok-za-krokem/

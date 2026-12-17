@@ -69,4 +69,5 @@ Před zakrytováním skříně je dobré ověřit, že vše správně naběhne.
 Děkování.
 
 tímto bych chtěl poděkovat Ondrovy Pumrovy a Kubovy Maisnerovy za pomoc výměny grafické karty
-a používal jsem AI jako návod pro výměnu GPU 
+
+AI jsem použil jako návod pro výměnu GPU a pomoc při vytváření citaci podle norem
